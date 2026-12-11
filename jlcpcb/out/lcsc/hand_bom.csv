@@ -1,0 +1,4 @@
+Qty,Designator,Description,Manufacturer,MPN,Side,Note
+2,J1 J2,SMA jack THT vertical,TE Connectivity,5-1814832-2,top,Top side. Also stocked at LCSC as C482015
+6,J3 J4 J5 J6 J7 J8,4mm banana jack,Keystone Electronics,575-8,top,Top side. 575-4 is too short (see upstream README)
+1,CASE_HAMMOND_1590BBK1,Aluminium case,Hammond,1590B,-,The PCB replaces the lid. 1590BBK is powder coated: remove the coating on the rim for ground contact or use the unpainted 1590B
